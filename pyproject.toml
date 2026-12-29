@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "prompt-partner-toolkit"
+version = "0.1.0"
+description = "Validation and reproducible packaging tools for the PromptPartner Agent Skill"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+authors = [{name = "PromptPartner contributors"}]
+dependencies = []
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Software Development :: Quality Assurance",
+]
+
+[project.urls]
+Repository = "https://github.com/Irieshuang/PromptPartner"
+
+[project.scripts]
+prompt-partner = "prompt_partner.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["prompt_partner*"]
